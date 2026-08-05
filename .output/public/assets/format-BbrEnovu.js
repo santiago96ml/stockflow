@@ -1,0 +1,1 @@
+var e=e=>new Intl.NumberFormat(`es-AR`,{style:`currency`,currency:`ARS`,maximumFractionDigits:0}).format(Number.isFinite(e)?e:0),t=e=>new Intl.NumberFormat(`es-AR`,{maximumFractionDigits:1}).format(Number.isFinite(e)?e:0),n=e=>new Intl.DateTimeFormat(`es-AR`,{day:`2-digit`,month:`short`,hour:`2-digit`,minute:`2-digit`}).format(new Date(e));export{t as n,n as r,e as t};
